@@ -2,44 +2,64 @@
 
 This site uses the [GovTrack API](https://www.govtrack.us/developers/api) to retrieve information about federal legislators and the bills they sponsor. We also expose an API so that this information can be accessed programatically.
 
-## Models
+This site was designed by the **SWESquad**, aka:
+* Arman Baratifar
+* Brian Hodge
+* Liz Furlan
+* Lan Nguyen
+* Oliver Croomes
+
+## Introduction and Use Cases
+
+## Design and API
+
+## Front-end Tools
+
+## Back-end Tools
+The application itself is written in Python, using Flask. The database layer, which has not yet been implemented, will use PostgreSQL. SQLAlchemy is used to let us speak SQL without writing SQL queries manually. SQLAlchemy requires models so that it can serialize objects into SQL and vice-versa; those models are described below.
+
+### Models
 
 Currently, our data exists as two different models: Bills and Legislators.
 
-### Bills contain the following fields:
-ID - This is the primary key by which bills are accessed in the database. We use the same ID used by GovTrack.
+***Bills contain the following fields:***
 
-Name - The full name of the bill.
+**ID** - This is the primary key by which bills are accessed in the database. We use the same ID used by GovTrack.
 
-Current Status - The current status of the bill in the legislative process. This field can take a number of values specified by GovTrack, e.g. "passed_bill" and "prov_kill_veto".
+**Name** - The full name of the bill.
 
-Bill Type - Bills belong either to the House or to the Senate, and there are a number of flavors of bills within those classifications as well. A full list of possible values is specified by GovTrack, and they include "house_bill", "senate_bill", and "house_resolution".
+**Current Status** - The current status of the bill in the legislative process. This field can take a number of values specified by GovTrack, e.g. "passed_bill" and "prov_kill_veto".
 
-Sponsors - A list of Legislators who are either sponsors or co-sponsors of the bill.
+**Bill Type** - Bills belong either to the House or to the Senate, and there are a number of flavors of bills within those classifications as well. A full list of possible values is specified by GovTrack, and they include "house_bill", "senate_bill", and "house_resolution".
 
-### Legislators contain the following fields:
-ID - This is the primary key by which legislators are accessed in the database. We use the same ID used by GovTrack.
+**Sponsors** - A list of Legislators who are either sponsors or co-sponsors of the bill.
 
-First Name - The legislator's first name.
+**Legislators contain the following fields:**
 
-Last Name - The legislator's last name.
+**ID** - This is the primary key by which legislators are accessed in the database. We use the same ID used by GovTrack.
 
-Party - The political party to which the legislator belongs.
+**First Name** - The legislator's first name.
 
-Description - A description of the role which the legislator is currently serving, e.g. "Representative for North Carolina's 4th congressional district".
+**Last Name** - The legislator's last name.
 
-Title - The legislator's official title which should prefix their name, e.g. "Representative" or "Senator".
+**Party** - The political party to which the legislator belongs.
 
-State - The state that the legislator represents.
+**Description** - A description of the role which the legislator is currently serving, e.g. "Representative for North Carolina's 4th congressional district".
 
-Birthday - The legislator's birthday in YYYY-MM-DD format.
+**Title** - The legislator's official title which should prefix their name, e.g. "Representative" or "Senator".
 
-Twitter - The legislator's official Twitter handle, if it exists.
+**State** - The state that the legislator represents.
 
-Youtube - The legislator's official Youtube username, if it exists.
+**Birthday** - The legislator's birthday in YYYY-MM-DD format.
 
-Start Date - The date on which the legislator officially began serving, in YYYY-MM-DD format.
+**Twitter** - The legislator's official Twitter handle, if it exists.
 
-Website - A link to the legislator's website, if it exists.
+**Youtube** - The legislator's official Youtube username, if it exists.
 
-Sponsored Bills - A list of bills for which the legislator is either sponsor or co-sponsor.
+**Start Date** - The date on which the legislator officially began serving, in YYYY-MM-DD format.
+
+**Website** - A link to the legislator's website, if it exists.
+
+**Sponsored Bills** - A list of bills for which the legislator is either sponsor or co-sponsor.
+
+## Hosting

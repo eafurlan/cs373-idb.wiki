@@ -64,7 +64,11 @@ Currently, our data exists as two different models: Bills and Legislators.
 
 ## Hosting
 
+**Server Software**
+
 The HTML pages are currently served using the render_template function in Flask. All pages currently display static content, but will later be updated to accept data from the back-end.
+
+**Host**
 
 This app is hosted in a containerized environment using Carina by Rackspace. The container image is uploaded to Docker Hub, so that it can be pulled onto the Carina server for hosting.
 

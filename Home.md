@@ -63,3 +63,8 @@ Currently, our data exists as two different models: Bills and Legislators.
 **Sponsored Bills** - A list of bills for which the legislator is either sponsor or co-sponsor.
 
 ## Hosting
+
+The app is served using the render_template function in Flask. All pages currently display static content.
+
+This app is hosted in a containerized environment using Carina by Rackspace. The container image is uploaded to Docker Hub, so that it can be pulled onto the Carina server for hosting.
+

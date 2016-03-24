@@ -76,6 +76,7 @@ Again, these are described below, so here we just include links for each of the 
 [Requests](http://docs.python-requests.org/)
 
 **Modeling Tools**
+
 These tools were used to make diagrams and models:
 
 [APIary](http://apiary.io/) - This was used to model and document our future restful API

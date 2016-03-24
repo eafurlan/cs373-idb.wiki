@@ -34,7 +34,7 @@ We want to create a one-stop-shop for seeing all relevant information about a le
 
 The front-end design of our website is organized into several layers of html, css, scripts, and the flask framework.  
 
-Our html pages are formatted as templates, hosted on Flask. They are based off one base file, and all changing content is added in blocks to that page. From this base, we made the splash page, which uses a looping video in the background (used with permission from Chris Heald: https://vimeo.com/62124658). This page also displays our navbar, which is implemented with flask's Flask-Nav library to change which tab is active.
+Our html pages are formatted as templates, hosted on Flask. They are based off one base file, and all changing content is added in blocks to that page. From this base, we made the splash page, which uses a looping video in the background (used with permission from Chris Heald: https://vimeo.com/62124658). This page also displays our navbar, which is implemented with an Angular ng-controller.
 
 Next come the grid pages, for Members of Congress and Bills, that show a table of three example elements. These tables were make clickable with a jQuery function based on the "clickable-row" class designation (found in clickable.js), and were made sortable through an AngularJS (found in sortBills.js). This script creates an Angular module (sortApp) and a controller (mainController), and uses a JSON style list of bills and their information, gleamed from govtrack.us 's API. Angular "rolls in" each row of data, and rearranges the rows based on which headers are clicked. The same process is used for the Members of Congress page and table, instead using the sortPeople.js Angular script.
 

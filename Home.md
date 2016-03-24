@@ -15,6 +15,16 @@ This site was designed by the **SWESquad**, aka:
 
 ## Front-end Tools
 
+The front-end design of our website is organized into several layers of html, css, scripts, and the flask framework.  
+
+Our html pages are formatted as templates, hosted on Flask. They are based off one base file (base.html), and all changing content is added in blocks to that page. From this base, we made the splash page, which uses a looping video in the background (from https://vimeo.com/62124658). This page also displays our navbar, which is implemented with flask's Flask-Nav library to change which tab is active.
+
+Next come the grid pages, for Members of Congress and Bills, that show a grid of three example elements. These grids were make clickable with a jQuery function based on the "clickable-row" class designation (found in clickable.js), and were made sortable through an AngularJS (found in sortBills.js). This script creates an Angular module (sortApp) and a controller (mainController), and uses a JSON style list of bills and their information, gleamed from govtrack.us 's API. Angular "rolls in" each row of data, and rearranges the rows based on which headers are clicked. The same process is used for the Members of Congress page and grid, instead using the sortPeople.js Angular script.
+
+Six individual pages with example people or bills were also made. These are also created with templates, that scrape JSON data to fill in the necessary fields, and add a picture for people. Those elements that are linkable (link to a bill's full text, congress member's website, youtube, or twitter) are links. 
+
+The About Us page also uses a template format, with each group member's information in a separate text file.
+
 ## Back-end Tools
 The application itself is written in Python, using Flask. The database layer, which has not yet been implemented, will use PostgreSQL. SQLAlchemy is used to let us speak SQL without writing SQL queries manually. SQLAlchemy requires models so that it can serialize objects into SQL and vice-versa; those models are described below.
 

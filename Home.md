@@ -145,6 +145,7 @@ Currently, our data exists as two different models: Bills and Legislators.
 **Sponsored Bills** - A list of bills for which the legislator is either sponsor or co-sponsor.
 
 ![UML diagram](http://yuml.me/34648574)
+
 A UML diagram expressing the Bills and Legislators many-to-many relationship.
 
 **_A note about SQL relationships:_**

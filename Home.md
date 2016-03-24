@@ -11,6 +11,10 @@ This site was designed by the **SWESquad**, aka:
 
 ## Introduction and Use Cases
 
+Our project is a collection of current legislators and the bills that they have sponsored or cosponsored. With this information, one can see how effective a legislator is (by looking at the number, age, and state of the bills he or she wrote), who supports a specific initiative, the state of bills in both the Senate and the House of Representatives, and other such data.
+
+With this information publicly available, we hope to make it easier to "check the record" of legislators, to verify their effectiveness and any claims made on the campaign trail. A user can also search for bills dealing with a particular topic, and see which Senators and Representatives support or oppose various laws and proposals dealing with that topic. We feel that the ability for average voters to access this information is incredibly important in a democracy, especially now (during an election year).
+
 ## Design and API
 
 ## Front-end Tools

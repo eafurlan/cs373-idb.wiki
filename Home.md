@@ -167,6 +167,14 @@ The HTML pages are currently served using the render_template function in Flask.
 
 This app is hosted in a containerized environment using Carina by Rackspace. The container image is uploaded to Docker Hub, so that it can be pulled onto the Carina server for hosting.
 
+**Hosting Instructions**
+
+A Dockerfile is required so that docker will know how to build the image. The Dockerfile should define a base environment, as well as any required packages. Explicit syntax can be found [here](https://www.digitalocean.com/community/tutorials/docker-explained-using-dockerfiles-to-automate-building-of-images). 
+
+Connecting to Carina is as simple as downloading an access file for your cluster and sourcing the environment variables. See [this Carina tutorial](https://getcarina.com/docs/getting-started/getting-started-on-carina/) for more info.
+
+Once connected to the cluster, your generated image can be deployed.
+
 **_A note on the Carina container environment:_**
 
 To date, the majority of cloud systems have focused on scalability and portability, which is reasonable - if the goal is to sell cloud computing power to businesses and users, you want your cloud to be able to support as many users simultaneously as possible, and to be fairly agnostic to the kind of things your users are trying to run. To these ends, virtualization was used, which is to say, virtual machines were deployed on the servers, and the user applications were run on those virtual machines.

@@ -15,7 +15,7 @@ This section contains an overview of the various tools and technologies used in 
 **Front-end Tools**
 These are described in depth below, so here we'll just include links.
 [Angular.js](https://angularjs.org/)
-[JQuery](https://jquery.com/)
+[jQuery](https://jquery.com/)
 [Bootstrap](http://getbootstrap.com/)
 
 **Back-end Tools**

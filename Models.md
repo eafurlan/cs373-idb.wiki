@@ -44,7 +44,9 @@ Currently, our data exists as two different models: Bills and Legislators.
 
 A UML diagram expressing the Bills and Legislators many-to-many relationship.
 
-**_A note about SQL relationships:_**
+***
+
+### **_A note about SQL relationships:_**
 The relationship between Legislators and Bills is a many-to-many relationship. A many-to-many relationship between two classes, A and B, implies that A can have a child list consisting of several B's, and vice versa. In our case, a Legislator can sponsor multiple Bills, and a Bill can be sponsored by multiple Legislators.
 
 SQLAlchemy has two ways of representing this kind of relationship. The first is directly associating a given Bill with a given Legislator via an association table. To express that a Legislator sponsors multiple bills, there would be multiple entries in the association table with the Legislator's primary key, each of them mapping to a different Bill primary key, and vice versa for Bills.

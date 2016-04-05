@@ -1,44 +1,44 @@
 Currently, our data exists as two different models: Bills and Legislators.
 
-***Bills contain the following fields:***
+## ***Bills contain the following fields:***
 
-**ID** - This is the primary key by which bills are accessed in the database. We use the same ID used by GovTrack.
+* **ID** - This is the primary key by which bills are accessed in the database. We use the same ID used by GovTrack.
 
-**Name** - The full name of the bill.
+* **Name** - The full name of the bill.
 
-**Current Status** - The current status of the bill in the legislative process. This field can take a number of values specified by GovTrack, e.g. "passed_bill" and "prov_kill_veto".
+* **Current Status** - The current status of the bill in the legislative process. This field can take a number of values specified by GovTrack, e.g. "passed_bill" and "prov_kill_veto".
 
-**Bill Type** - Bills belong either to the House or to the Senate, and there are a number of flavors of bills within those classifications as well. A full list of possible values is specified by GovTrack, and they include "house_bill", "senate_bill", and "house_resolution".
+* **Bill Type** - Bills belong either to the House or to the Senate, and there are a number of flavors of bills within those classifications as well. A full list of possible values is specified by GovTrack, and they include "house_bill", "senate_bill", and "house_resolution".
 
-**Sponsors** - A list of Legislators who are either sponsors or co-sponsors of the bill.
+* **Sponsors** - A list of Legislators who are either sponsors or co-sponsors of the bill.
 
-**Legislators contain the following fields:**
+## **Legislators contain the following fields:**
 
-**ID** - This is the primary key by which legislators are accessed in the database. We use the same ID used by GovTrack.
+* **ID** - This is the primary key by which legislators are accessed in the database. We use the same ID used by GovTrack.
 
-**First Name** - The legislator's first name.
+* **First Name** - The legislator's first name.
 
-**Last Name** - The legislator's last name.
+* **Last Name** - The legislator's last name.
 
-**Party** - The political party to which the legislator belongs.
+* **Party** - The political party to which the legislator belongs.
 
-**Description** - A description of the role which the legislator is currently serving, e.g. "Representative for North Carolina's 4th congressional district".
+* **Description** - A description of the role which the legislator is currently serving, e.g. "Representative for North Carolina's 4th congressional district".
 
-**Title** - The legislator's official title which should prefix their name, e.g. "Representative" or "Senator".
+* **Title** - The legislator's official title which should prefix their name, e.g. "Representative" or "Senator".
 
-**State** - The state that the legislator represents.
+* **State** - The state that the legislator represents.
 
-**Birthday** - The legislator's birthday in YYYY-MM-DD format.
+* **Birthday** - The legislator's birthday in YYYY-MM-DD format.
 
-**Twitter** - The legislator's official Twitter handle, if it exists.
+* **Twitter** - The legislator's official Twitter handle, if it exists.
 
-**Youtube** - The legislator's official Youtube username, if it exists.
+* **Youtube** - The legislator's official Youtube username, if it exists.
 
-**Start Date** - The date on which the legislator officially began serving, in YYYY-MM-DD format.
+* **Start Date** - The date on which the legislator officially began serving, in YYYY-MM-DD format.
 
-**Website** - A link to the legislator's website, if it exists.
+* **Website** - A link to the legislator's website, if it exists.
 
-**Sponsored Bills** - A list of bills for which the legislator is either sponsor or co-sponsor.
+* **Sponsored Bills** - A list of bills for which the legislator is either sponsor or co-sponsor.
 
 ![UML diagram](http://yuml.me/34648574)
 

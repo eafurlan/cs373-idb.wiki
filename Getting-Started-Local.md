@@ -64,7 +64,7 @@ and copy the following into the IDLE ( the python program you just ran )
     Base.metadata.drop_all(engine)
     Base.metadata.create_all(engine)
 
-
+This bit of code imports all that you need to setup a LOCAL instance of the database that you can 
 
 
 

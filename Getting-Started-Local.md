@@ -29,3 +29,4 @@ Which installs python3 and the python package manager. If you're on a UTCS lab c
      source ILDB_PYTHON/bin/activate  
      echo $(!!) >> ~/.bashrc`  
 
+Which puts you in an empty python project just for this particular project where you are free to install any packages without fear of collision with other packages.

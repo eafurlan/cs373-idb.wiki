@@ -64,7 +64,16 @@ and copy the following into the IDLE ( the python program you just ran )
     Base.metadata.drop_all(engine)
     Base.metadata.create_all(engine)
 
-This bit of code imports all that you need to setup a LOCAL instance of the database that you can 
+This bit of code imports all that you need to setup a LOCAL instance of the database that you can query against ( create data, delete data, view it, etc.). A quick glance through the models.py file shows what models are available for use. Tests.py shows good examples of code to write. For example...
 
+                 test_bill = Bill(id=3)                                                              
+                 session.add(test_bill)                                                              
+                 session.commit()                                                                    
+                                                                                                     
+                 cur_bill = session.query(Bill).filter_by(id=3).first()                              
+                 cur_bill                                              
+                                                                                                     
+                 session.delete(cur_bill) 
 
+Creates a bill with all empty attributes except for the id, queues that bill to be added to the database table, then adds it. Then you create a query for all Bills with an id of 3 and get the first bill which meets that criteria. Then you type the name of the cur bill to see the representation as a string. Then you delete it.
 

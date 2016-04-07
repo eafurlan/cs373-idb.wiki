@@ -48,7 +48,11 @@ With all these changes, our previous clickability functionality was lost. The ta
 
 Within this function, we can access the current bill or legislator with the “this” keyword. But, Angular's method of changing the url added a “#” to the path on certain browsers. To avoid that, we configure our Angular module to set html5 mode to true. Even after that, Angular's mechanism for changing the url _does not reload the page_. We tried several Angular and jQuery specific reload methods, to no avail. Finally, we settled on changing the url and loading the page with jQuery. 
 
-We learned about some of Angular's limitations in this section, namely its fragility with dynamic links, and its poor support for changing pages, and learned how to work around them with a mix of careful coding and using other libraries. 
+Through this process, we learned about some of Angular's limitations in this section, namely its fragility with dynamic links, and its poor support for changing pages, and learned how to work around them with a mix of careful coding and using other libraries. 
+
+Each Legislator and Bill page uses a template that utilizes the data brought in by Angular. These pages, like all our pages, consist of a block of content loaded into a main template html page. 
+
+Our About Us page uses a similar schema, but each member of the team has their own template, and these are loaded into the about.html page using Flask's ability to include logical statements. 
 
 Throughout all of these pages, several Bootstrap components are utilized. Bootstrap's navbar is the basis for the current navbar's design and styling. Another navbar (which happens to be transparent) was used for the sticky footer seen at the bottom of each page (the SWESquad link, that directs users to the About Us page). Bootstrap's table CSS specifications created the table's styling (although the content is added dynamically). The table is also responsive, becoming an independently scrollable unit when viewed on small screens and mobile devices. Bootstrap's grid system was also utilized in the layout of each individual Member of Congress page, to space legislators' images and information.
 

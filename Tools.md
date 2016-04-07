@@ -14,21 +14,6 @@ This section contains an overview of the various tools and technologies used in 
 
 [pydoc](http://pydoc.org/”) - pydoc is a quick and easy way to document python code. This tool helped us create an html file with a summary of all our classes and functions.
 
-**Front-end Tools**
-These are described in depth below, so here we'll just include links.
-[Angular.js](https://angularjs.org/)
-[jQuery](https://jquery.com/)
-[Bootstrap](http://getbootstrap.com/)
-
-**Back-end Tools**
-Again, these are described below, so here we just include links for each of the technologies.
-[Flask](http://flask.pocoo.org/)
-[SQLAlchemy](http://www.sqlalchemy.org/)
-[Docker](http://www.docker.com/)
-[Carina](https://getcarina.com/)
-[Python UnitTest](https://docs.python.org/2/library/unittest.html)
-[Requests](http://docs.python-requests.org/)
-
 **Modeling Tools**
 
 These tools were used to make diagrams and models:
@@ -39,13 +24,19 @@ These tools were used to make diagrams and models:
 
 ## Front-end Tools
 
+These are described in depth below, so here we'll just include links.
+[Angular.js](https://angularjs.org/)
+[jQuery](https://jquery.com/)
+[Bootstrap](http://getbootstrap.com/)
+[dirPagination.js](https://github.com/michaelbromley/angularUtils-pagination)
+
 The front-end design of our website is organized into several layers of html, css, scripts, and the flask framework.  
 
 Our html pages are formatted as templates, hosted on Flask. They are based off one base file, and all changing content is added in blocks to that page. From this base, we made the splash page, which uses a looping video in the background (used with permission from Chris Heald: https://vimeo.com/62124658). This page also displays our navbar, which is implemented with an Angular ng-controller.
 
 Next come the table pages, for Members of Congress and Bills, that show a table of all the elements.
 
-To make the table fully functional, AngularJS, jQuery, and the dirPagination,js plugin are used. First, the table is filterable. An angular “ng-model” tag of “search” links the search bar to the table, and the “filter:search” tag shows only those rows in the table that match the search terms used (matched to any field in the row).
+To make the table fully functional, AngularJS, jQuery, and the [dirPagination.js](https://github.com/michaelbromley/angularUtils-pagination) plugin (made by [michaelbromley](https://github.com/michaelbromley)) are used. First, the table is filterable. An angular “ng-model” tag of “search” links the search bar to the table, and the “filter:search” tag shows only those rows in the table that match the search terms used (matched to any field in the row).
 
 Additionally, the table is sortable by column. Each table header cell includes an “ng-click” tag that calls a function (“sort()”). This function, defined in sortBills.js and sortPeople.js, sets variables for what key is used to sort the rows, and whether or not the data is sorted in reverse order.  These scripts each create an Angular module (sortApp) and a controller (mainController), and load from our API a list of bills/legislators and their information. Angular  rearranges the rows based on which headers are clicked.
 
@@ -64,5 +55,14 @@ Throughout all of these pages, several Bootstrap components are utilized. Bootst
 The last piece of the flask framework is routing. Our views.py folder is several functions, each with flask-specific decorators, used to render individual pages based on several different urls. For example, to get to the splash page, one can specify "ildb.me" or "ildb.me/index" or "ildb.me/index.html"; all render the same page.
 
 ## Back-end Tools
+
+**Back-end Tools**
+Again, these are described below, and in other sections, so here we just include links for each of the technologies.
+[Flask](http://flask.pocoo.org/)
+[SQLAlchemy](http://www.sqlalchemy.org/)
+[Docker](http://www.docker.com/)
+[Carina](https://getcarina.com/)
+[Python UnitTest](https://docs.python.org/2/library/unittest.html)
+[Requests](http://docs.python-requests.org/)
 
 The application itself is written in Python, using Flask. The database layer, which has not yet been implemented, will use PostgreSQL. SQLAlchemy is used to let us speak SQL without writing SQL queries manually. SQLAlchemy requires models so that it can serialize objects into SQL and vice-versa; those models are described below.

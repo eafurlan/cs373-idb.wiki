@@ -43,5 +43,28 @@ Which will install
     gunicorn~=19.3 - webserver to keep docker from dying on us
     flask-restful~=0.3.5 - used to create a restful API and restful API endpoints
 
-Now 
+To get get a good feel for interacting and using the project run 
+    
+    python3
+
+and copy the following into the IDLE ( the python program you just ran ) 
+    
+    import unittest
+    import sys
+
+    from sqlalchemy import create_engine
+    from sqlalchemy.orm import sessionmaker, relationship
+
+    from models import *
+
+    engine = create_engine('sqlite:///:memory:')
+
+    Session = sessionmaker(bind=engine)
+    session = Session()
+    Base.metadata.drop_all(engine)
+    Base.metadata.create_all(engine)
+
+
+
+
 

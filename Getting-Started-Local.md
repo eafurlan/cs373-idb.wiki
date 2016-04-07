@@ -30,3 +30,16 @@ Which installs python3 and the python package manager. If you're on a UTCS lab c
      echo $(!!) >> ~/.bashrc`  
 
 Which puts you in an empty python project just for this particular project where you are free to install any packages without fear of collision with other packages.
+
+After installing those programs, you have to install the python dependencies needed to run the project. To do that run
+    pip install -U -r requirements.txt 
+
+Which will install 
+
+Flask~=0.10 - the web backend framework we use to create routes 
+Flask-Script~=2.0 - dependency for Flask
+Flask-SQLAlchemy~=2.0 - used so we don't have to write ugly SQL syntax if we don't want to.
+PyMySQL~=0.6 - dependency for using SQL alchemy for 
+gunicorn~=19.3 - webserver to keep docker from dying on us
+flask-restful~=0.3.5 - used to create a restful API and restful API endpoints
+

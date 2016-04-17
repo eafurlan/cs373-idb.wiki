@@ -15,8 +15,7 @@ Connecting to Carina is as simple as downloading an access file for your cluster
 Once connected to the cluster, your generated image can be deployed.
 
 A container can be started or stopped using the commands:
-`docker start <id>`
-`docker stop <id>`
+`docker start/stop <id>`
 
 View logs for a particular container using:
 `docker logs <id>`

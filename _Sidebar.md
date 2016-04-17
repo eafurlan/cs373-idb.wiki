@@ -15,3 +15,5 @@
 **[Models](https://github.com/eafurlan/cs373-idb/wiki/Models)**
 
 **[Testing](https://github.com/eafurlan/cs373-idb/wiki/Testing)**
+
+**[User Stories](https://github.com/eafurlan/cs373-idb/wiki/User-Stories)**

@@ -70,3 +70,6 @@ Again, these are described below, and in other sections, so here we just include
 [Requests](http://docs.python-requests.org/)
 
 The application itself is written in Python, using Flask. The database layer, which has not yet been implemented, will use PostgreSQL. SQLAlchemy is used to let us speak SQL without writing SQL queries manually. SQLAlchemy requires models so that it can serialize objects into SQL and vice-versa; those models are described below.
+
+## Embedding-Media Services
+Most media was embedded using links. The photos of legislators were from the [govtrack website](https://www.govtrack.us/data/photos/) using govtrack's ids for the legislators. The twitter feed was embedded using their custom script and setting the `data-screen-name` attribute to their twitter username. In this way, twitter feeds could be dynamically embedded into each legislator's page. 

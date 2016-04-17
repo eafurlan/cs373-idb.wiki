@@ -1,4 +1,4 @@
-We used [planitpoker](http://www.planitpoker.com) to vote on how long we thought it would take to complete the user stories. One time unit is equivalent to 30 minutes. Our planitpoker session is [here](http://www.planitpoker.com/board/#/room/91bb733f26b64aa9afc4f87fb7df2034).
+For the last phase of the project, we had to create user stores and estimate how long it would take to complete. We used [planitpoker](http://www.planitpoker.com) to estimate. One time unit is equivalent to 30 minutes. Our planitpoker session is [here](http://www.planitpoker.com/board/#/room/91bb733f26b64aa9afc4f87fb7df2034).
 
 ## Tasks
 

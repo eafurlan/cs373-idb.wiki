@@ -14,6 +14,13 @@ Connecting to Carina is as simple as downloading an access file for your cluster
 
 Once connected to the cluster, your generated image can be deployed.
 
+A container can be started or stopped using the commands:
+`docker start <id>`
+`docker stop <id>`
+
+View logs for a particular container using:
+`docker logs <id>`
+
 **_A note on the Carina container environment:_**
 
 To date, the majority of cloud systems have focused on scalability and portability, which is reasonable - if the goal is to sell cloud computing power to businesses and users, you want your cloud to be able to support as many users simultaneously as possible, and to be fairly agnostic to the kind of things your users are trying to run. To these ends, virtualization was used, which is to say, virtual machines were deployed on the servers, and the user applications were run on those virtual machines.

@@ -13,3 +13,11 @@ We use a number of queries to the GovTrack API to retrieve information about cur
 After scraping the raw GovTrack JSON and converting that into a set of JSON objects containing only the information we're interested in, we use another Python script to move those objects from JSON to the database. This script builds Bill, Legislator, and Sponsor Bill Association objects using the constructors in models.py, and populating the fields in those objects from the JSON outputted from the Data Retrieval step. The Bill and Legislator objects are constructed and committed to the database first, followed by the Sponsor Bill Association objects, so as to not violate foreign key constraints.
 
 We start by populating the ildb-dev database, and then migrate to ildb-prod once we've confirmed that all the entries are correct. 
+
+##Useful Tools##
+
+When managing a database, it can often be helpful to utilize a GUI based tool. There are many commands to memorize when interacting with the database, and having these all available in a graphical tool can be useful if they are forgotten. Our tool of choice was MySQLWorkbench. It was very useful in performing tasks like adjusting user permissions and backing up data. It was also useful when performing queries. 
+
+##Backing It Up##
+
+Backing up a database is critical and can save many headaches down the road. When constantly developing new models and adding data in different ways, certain data can often be inadvertently overridden. This could potentially provide huge headaches. However, the ability to restore from a previous backup relieves any potential pain from mishaps caused. For this reason, backing up regularly is incredibly important.

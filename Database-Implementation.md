@@ -16,7 +16,7 @@ We start by populating the ildb-dev database, and then migrate to ildb-prod once
 
 ##Useful Tools##
 
-When managing a database, it can often be helpful to utilize a GUI based tool. There are many commands to memorize when interacting with the database, and having these all available in a graphical tool can be useful if they are forgotten. Our tool of choice was MySQLWorkbench. It was very useful in performing tasks like adjusting user permissions and backing up data. It was also useful when performing queries. 
+When managing a database, it can often be helpful to utilize a GUI based tool. There are many commands to memorize when interacting with the database, and having these all available in a graphical tool can be useful if they are forgotten. Our tool of choice was [MySQLWorkbench](https://www.mysql.com/products/workbench/). It was very useful in performing tasks like adjusting user permissions and backing up data. It was also useful when performing queries. 
 
 ##Backing It Up##
 

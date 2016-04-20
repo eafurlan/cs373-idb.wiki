@@ -1,1 +1,5 @@
-...
+So...
+
+We do have a LOT of data, it's just so small that it's able to be pulled into the front end with relative ease over anything but a snail-like internet connection.
+
+So, in order to implement our search, what we actually do is pull all of our data into the frontend and re-implement the AND and OR queries for search in an angular filter. An Angular filter is basically a python filter, but it's tied to the view and can be configured to update simultaneous with changes on the view (in our case, when the user enters text). We hard-coded the values to avoid the potential overhead of using reflection to figure out what objects of these angular objects (which could be pretty heavy) aren't inherited from their parent prototypes. Then the rest is literally two for loops to make sure the terms exist in either at least on or at least all of the items being displayed.

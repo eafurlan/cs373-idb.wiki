@@ -4,6 +4,8 @@
 
 **[Design: API](https://github.com/eafurlan/cs373-idb/wiki/Design:-API)**
 
+**[Current Search Implementation](https://github.com/eafurlan/cs373-idb/wiki/Current-Search-Implementation)**  
+
 **[Models](https://github.com/eafurlan/cs373-idb/wiki/Models)**
 
 **[Database Implementation](https://github.com/eafurlan/cs373-idb/wiki/Database-Implementation)**

@@ -1,4 +1,4 @@
-Since our project is still in the early stages, the design is still pretty simple. As a result, the API we've developed so far is also fairly straight-forward, and is certainly subject to changing as we move forward. Here, we'll keep an up-to-date description of the API.
+Rather than using Flask alone to implement our API, we used [Flask-RESTful](http://flask-restful.readthedocs.org/en/latest/) which is an extension of Flask that streamlines the development of RESTful APIs. With Flask alone, the routing decorator requires the type of HTTP request to be specified. With Flask-RESTful, a class resource is defined with type of HTTP requests as methods of the class.
 
 _GET request: /api/legislators{?limit}_
 Returns a list of all Legislators in the database. There is an optional limit argument where the number of legislators to return can be specified.

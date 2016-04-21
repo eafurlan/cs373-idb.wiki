@@ -1,3 +1,4 @@
+# API   
 Rather than using Flask alone to implement our API, we used [Flask-RESTful](http://flask-restful.readthedocs.org/en/latest/) which is an extension of Flask that streamlines the development of RESTful APIs. With Flask alone, the routing decorator requires the type of HTTP request to be specified. With Flask-RESTful, a class resource is defined with type of HTTP requests as methods of the class.
 
 _GET request: /api/legislators{?limit}_

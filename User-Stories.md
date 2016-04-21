@@ -6,7 +6,7 @@ For the last phase of the project, we had to create user stores and estimate how
 **Estimated Time:**  40 (20 hours)   
 **Actual Time:** 15 hours    
 
-**Story 2:** The word count for the wiki should be 5,000 words. Every member must make sure to contribute to writing it. Make sure to proof read.  
+**Story 2:** The word count for the wiki should be 5,000 words. Every member must make sure to contribute to writing it. Make sure to proof read.
 **Estimated Time:**  5 (2.5 hours)   
 **Actual Time:** 2 hours    
 
@@ -16,7 +16,7 @@ For the last phase of the project, we had to create user stores and estimate how
 
 **Story 4:** Make page for table using SWEcune's API. Make the links in the table clickable. Make sure the table has pages.  
 **Estimated Time:**  8 (4 hours)   
-**Actual Time:**  
+**Actual Time:**  10 (5 hours) so far
 
 **Story 5:** Look at swecune.com and answer the following questions: what did they do well? what did we learn from their website? what can they do better? what puzzles us about their website?   
 **Estimated Time:**  1 (0.5 hours)   

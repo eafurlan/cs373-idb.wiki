@@ -2,7 +2,7 @@
 
 **[Introduction and Use Cases](https://github.com/eafurlan/cs373-idb/wiki/Introduction-and-Use-Cases)**
 
-**[Design: API and Search](https://github.com/eafurlan/cs373-idb/wiki/Design:-API-and-Search)**
+**[Design: API](https://github.com/eafurlan/cs373-idb/wiki/Design:-API)**
 
 **[Models](https://github.com/eafurlan/cs373-idb/wiki/Models)**
 
